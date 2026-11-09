@@ -4,7 +4,6 @@
 
 soong_namespace {
     imports: [
-        "hardware/qcom-caf/sm6375-6.1",
         "device/motorola/sm6375-common",
         "hardware/motorola",
     ],
