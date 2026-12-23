@@ -15769,6 +15769,32 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
+    name: "audioadsprpcd",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/audioadsprpcd",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+    check_elf_files: false,
+}
+
+cc_prebuilt_binary {
     name: "capsense_reset",
     owner: "motorola",
     target: {
